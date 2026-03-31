@@ -1,0 +1,25 @@
+# GameNGen Mini — Requirements
+# Install with: pip install -r requirements.txt
+# Works on CPU-only machines (GPU optional but faster)
+
+# Core ML
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Reinforcement Learning environment
+gymnasium[classic-control]>=0.29.0
+
+# Image handling
+Pillow>=10.0.0
+numpy>=1.24.0
+
+# Visualization
+matplotlib>=3.7.0
+
+# Optional but recommended
+imageio>=2.31.0       # Save GIF videos with --record flag
+# imageio-ffmpeg      # Uncomment for MP4 output
+
+# Optional: Atari games (more visually interesting than CartPole)
+# pip install gymnasium[atari] ale-py
+# Then set ENV_NAME = "ALE/Pong-v5" in config.py
